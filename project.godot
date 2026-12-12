@@ -1,0 +1,7 @@
+; Engine configuration file.
+
+[application]
+
+config/name="Acolytes"
+config/icon="res://icon.png"
+config/features=PackedStringArray("4.8")
