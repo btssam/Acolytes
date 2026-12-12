@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://xk5ihda0iv6" path="res://Assets/combat_tiles1.png" id="1_3u2pm"]
 [ext_resource type="Texture2D" uid="uid://cl7ogwn8ml56c" path="res://Assets/single_grid.png" id="2_6neli"]
+[ext_resource type="Texture2D" uid="uid://dpqinn1t8ut0g" path="res://Assets/Fantasy Battle Pack/Tiles/FullTileset.png" id="3_s86st"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6neli"]
 texture = ExtResource("1_3u2pm")
@@ -89,6 +90,9 @@ texture = ExtResource("2_6neli")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iqyeo"]
+texture = ExtResource("3_s86st")
+
 [resource]
 tile_size = Vector2i(32, 32)
 terrain_set_0/mode = 0
@@ -98,3 +102,4 @@ terrain_set_0/terrain_1/name = "Rock"
 terrain_set_0/terrain_1/color = Color(0.5, 0.4375, 0.25, 1)
 sources/1 = SubResource("TileSetAtlasSource_6neli")
 sources/2 = SubResource("TileSetAtlasSource_4gj5m")
+sources/3 = SubResource("TileSetAtlasSource_iqyeo")

@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bb7sr7e56dvks"]
+
+[ext_resource type="Texture2D" uid="uid://dkuu8ol4bk66n" path="res://Assets/Fantasy Battle Pack/Sprite Sheets/Wizard/Wizard_Red1.png" id="1_ggwph"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fn43u"]
+size = Vector2(32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhk5j"]
+atlas = ExtResource("1_ggwph")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yd6lb"]
+atlas = ExtResource("1_ggwph")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ywrjv"]
+atlas = ExtResource("1_ggwph")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0gde4"]
+atlas = ExtResource("1_ggwph")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8h2ub"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jhk5j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yd6lb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ywrjv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0gde4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[node name="Combat_Acolyte_Template" type="Node2D" unique_id=411491320]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=956810047]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1684308957]
+shape = SubResource("RectangleShape2D_fn43u")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1386769114]
+sprite_frames = SubResource("SpriteFrames_8h2ub")
+autoplay = "default"
+frame_progress = 0.8838201
