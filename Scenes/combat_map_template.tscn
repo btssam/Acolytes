@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://cwb3knli8d6od"]
 
 [ext_resource type="TileSet" uid="uid://d23cjhbskfkhh" path="res://Resources/combat_tileset_1.tres" id="1_eu6co"]
-[ext_resource type="Script" uid="uid://dnxbvjsd7exoc" path="res://Scenes/grid_tile_map.gd" id="2_4gj5m"]
-[ext_resource type="PackedScene" uid="uid://bb7sr7e56dvks" path="res://Scenes/Combat_Acolyte_Template.tscn" id="3_pxsdb"]
+[ext_resource type="Script" uid="uid://dnxbvjsd7exoc" path="res://Scripts/grid_tile_map.gd" id="2_4gj5m"]
+[ext_resource type="PackedScene" uid="uid://bb7sr7e56dvks" path="res://Scenes/combat_acolyte_template.tscn" id="3_pxsdb"]
 [ext_resource type="Theme" uid="uid://ud41cc4bp13" path="res://Resources/main_theme.tres" id="4_iqyeo"]
 [ext_resource type="PackedScene" uid="uid://5k3e3yn13lf1" path="res://Scenes/card_ui_template.tscn" id="5_wfr4m"]
 
@@ -44,6 +44,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="CardDock" type="Control" parent="UI/FullScreen" unique_id=1975496038]
 layout_mode = 1

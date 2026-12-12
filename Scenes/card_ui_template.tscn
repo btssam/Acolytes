@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://5k3e3yn13lf1"]
 
 [ext_resource type="Theme" uid="uid://ud41cc4bp13" path="res://Resources/main_theme.tres" id="1_khuim"]
+[ext_resource type="Script" uid="uid://jjhu32pniovc" path="res://Scripts/card_ui.gd" id="2_am028"]
 
 [node name="CardUI" type="Control" unique_id=1674763567]
 custom_minimum_size = Vector2(64, 100)
@@ -10,6 +11,16 @@ anchors_preset = 0
 offset_right = 64.0
 offset_bottom = 100.0
 theme = ExtResource("1_khuim")
+script = ExtResource("2_am028")
+
+[node name="Panel" type="Panel" parent="." unique_id=2035242979]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1858834226]
 layout_mode = 1
@@ -18,12 +29,14 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 theme_override_constants/separation = 0
 
-[node name="CardARt" type="ColorRect" parent="VBoxContainer" unique_id=444441924]
+[node name="CardArt" type="ColorRect" parent="VBoxContainer" unique_id=444441924]
 custom_minimum_size = Vector2(64, 64)
 custom_maximum_size = Vector2(64, 64)
 layout_mode = 2
+mouse_filter = 2
 color = Color(1, 1, 0.49019608, 1)
 
 [node name="Title" type="Label" parent="VBoxContainer" unique_id=1884546053]
@@ -39,11 +52,3 @@ theme_override_font_sizes/font_size = 8
 text = "Deal 5 damage to everything always no matter what."
 horizontal_alignment = 1
 autowrap_mode = 2
-
-[node name="Panel" type="Panel" parent="." unique_id=2035242979]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
