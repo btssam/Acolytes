@@ -47,7 +47,7 @@ grow_vertical = 2
 
 [node name="CardDock" type="Control" parent="UI/FullScreen" unique_id=1975496038]
 layout_mode = 1
-anchor_top = 0.75
+anchor_top = 0.7
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
@@ -67,8 +67,22 @@ title_position = 1
 [node name="HBoxContainer" type="HBoxContainer" parent="UI/FullScreen/CardDock/FoldableContainer" unique_id=719933293]
 layout_mode = 2
 
-[node name="CardUI" parent="UI" unique_id=1731207889 instance=ExtResource("5_wfr4m")]
-offset_left = 22.0
-offset_top = 78.0
-offset_right = -554.0
-offset_bottom = -182.0
+[node name="CardSlot" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=182772447]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="ClipMask" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot" unique_id=1134186931]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot/ClipMask" unique_id=1674763567 instance=ExtResource("5_wfr4m")]
+layout_mode = 1
+anchors_preset = 2
+grow_vertical = 0
