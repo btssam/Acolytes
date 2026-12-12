@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dnxbvjsd7exoc" path="res://Scenes/grid_tile_map.gd" id="2_4gj5m"]
 [ext_resource type="PackedScene" uid="uid://bb7sr7e56dvks" path="res://Scenes/Combat_Acolyte_Template.tscn" id="3_pxsdb"]
 [ext_resource type="Theme" uid="uid://ud41cc4bp13" path="res://Resources/main_theme.tres" id="4_iqyeo"]
+[ext_resource type="PackedScene" uid="uid://5k3e3yn13lf1" path="res://Scenes/card_ui_template.tscn" id="5_wfr4m"]
 
 [node name="Combat_Map_Template" type="Node2D" unique_id=1775972133]
 
@@ -63,12 +64,11 @@ theme = ExtResource("4_iqyeo")
 title = "Card Dock"
 title_position = 1
 
-[node name="ColorRect" type="ColorRect" parent="UI/FullScreen/CardDock" unique_id=1231316277]
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(1, 1, 1, 0.34117648)
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/FullScreen/CardDock/FoldableContainer" unique_id=719933293]
+layout_mode = 2
+
+[node name="CardUI" parent="UI" unique_id=1731207889 instance=ExtResource("5_wfr4m")]
+offset_left = 22.0
+offset_top = 78.0
+offset_right = -554.0
+offset_bottom = -182.0
