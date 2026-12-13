@@ -1,8 +1,11 @@
 extends Control
 
-@export var title: String = 'CARD TITLE'
-@export var desc: String = 'Deal 5 [color=#ff5555]damage[/color] to everything always [u]no matter what[/u]'
-@export var card_art: CompressedTexture2D = preload("res://Assets/Portraits/Portrait Science Fantasy (2).png")
+@export var card_data: CardData:
+#	setter
+	set(value):
+		card_data = value
+		if is_node_ready():
+			apply_card_data()
 
 
 var initial_position: Vector2
@@ -12,22 +15,33 @@ var up_position: Vector2 = Vector2(0, -36)
 @onready var slot: Control = get_parent() as Control
 
 func _ready() -> void:
-	%Title.text = title
-	%Desc.text = desc
-	%CardArt.texture = card_art
+	apply_card_data()
 	initial_position = position
 	mouse_entered.connect(_on_mouse_entered)
 	mouse_exited.connect(_on_mouse_exited)
-	
+
+func apply_card_data() -> void:
+	if card_data == null:
+		return
+	%Title.text = card_data.title
+	%Desc.text = card_data.desc
+	%CardArt.texture = card_data.card_art
+
 func _on_mouse_entered():
 	#this can be tweened to be smoother
-	slot.clip_contents = false
+	if slot:
+		slot.clip_contents = false
+	else:
+		print('warning: parent slot missing')
 	z_index = 1
-	position = position + up_position
+	position = initial_position + up_position
 
 func _on_mouse_exited():
 	#this can be tweened to be smoother
-	slot.clip_contents = true
+	if slot:
+		slot.clip_contents = true
+	else:
+		print('warning: parent slot missing')
 	z_index = 0
 	position = initial_position
 	

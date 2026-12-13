@@ -3,6 +3,7 @@
 [ext_resource type="Theme" uid="uid://ud41cc4bp13" path="res://Resources/main_theme.tres" id="1_khuim"]
 [ext_resource type="Script" uid="uid://jjhu32pniovc" path="res://Scripts/card_ui.gd" id="2_am028"]
 [ext_resource type="Texture2D" uid="uid://cr6y6cn5yo43m" path="res://Assets/Portraits/Portrait Science Fantasy (54).png" id="3_3u6fe"]
+[ext_resource type="Resource" uid="uid://dpceslu0so260" path="res://Resources/Cards/Generic/dash.tres" id="3_dvfhm"]
 
 [node name="CardUI" type="Control" unique_id=1674763567]
 custom_minimum_size = Vector2(64, 100)
@@ -13,6 +14,7 @@ offset_right = 64.0
 offset_bottom = 100.0
 theme = ExtResource("1_khuim")
 script = ExtResource("2_am028")
+card_data = ExtResource("3_dvfhm")
 
 [node name="Panel" type="Panel" parent="." unique_id=2035242979]
 layout_mode = 1

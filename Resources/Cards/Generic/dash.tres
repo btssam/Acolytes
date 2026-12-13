@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dpceslu0so260"]
+
+[ext_resource type="Script" uid="uid://csjercbka8hp" path="res://Resources/card_data_resource.gd" id="1_1hra3"]
+[ext_resource type="Texture2D" uid="uid://kll07tx2ncie" path="res://Assets/Portraits/Portrait Science Fantasy (14).png" id="1_kchbv"]
+
+[resource]
+script = ExtResource("1_1hra3")
+title = "DASH"
+desc = "Move up to 3 tiles"
+card_art = ExtResource("1_kchbv")
+type = "Generic"
+rarity = "Starter"
+targeting_type = "Tile"
+metadata/_custom_type_script = "uid://csjercbka8hp"
