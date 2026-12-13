@@ -53,4 +53,4 @@ shape = SubResource("RectangleShape2D_fn43u")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1386769114]
 sprite_frames = SubResource("SpriteFrames_8h2ub")
 autoplay = "default"
-frame_progress = 0.93870586
+frame_progress = 0.75751746
