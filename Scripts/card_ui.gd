@@ -47,13 +47,15 @@ func apply_card_data() -> void:
 	if mana_icon:
 		%ManaIcon.visible =  true
 	else:
+		%ManaIcon.visible =  false
 		print('warning: no mana icon found')
 	
 	var target_icon: Texture2D = TARGETING_ICONS.get(card_data.targeting_type, null)
 	%TargetIcon.texture = target_icon
 	if target_icon:
-		%ManaIcon.visible =  true
+		%TargetIcon.visible =  true
 	else:
+		%TargetIcon.visible =  false
 		print('warning: no target icon found')
 	
 	

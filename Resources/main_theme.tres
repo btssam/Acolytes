@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://ud41cc4bp13"]
 
-[ext_resource type="FontFile" uid="uid://dnrsqgxwbvucc" path="res://Assets/monogram.ttf" id="1_rpoj5"]
+[ext_resource type="FontFile" uid="uid://dnrsqgxwbvucc" path="res://Assets/UI/monogram.ttf" id="1_rpoj5"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rpoj5"]
 

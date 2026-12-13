@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bb7sr7e56dvks"]
 
-[ext_resource type="Texture2D" uid="uid://dkuu8ol4bk66n" path="res://Assets/Fantasy Battle Pack/Sprite Sheets/Wizard/Wizard_Red1.png" id="1_ggwph"]
+[ext_resource type="Texture2D" uid="uid://dkuu8ol4bk66n" path="res://Assets/Combat/Fantasy Battle Pack/Sprite Sheets/Wizard/Wizard_Red1.png" id="1_ggwph"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fn43u"]
 size = Vector2(32, 32)

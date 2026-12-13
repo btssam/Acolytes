@@ -4,9 +4,9 @@
 [ext_resource type="Script" uid="uid://jjhu32pniovc" path="res://Scripts/card_ui.gd" id="2_am028"]
 [ext_resource type="Texture2D" uid="uid://cr6y6cn5yo43m" path="res://Assets/Portraits/Portrait Science Fantasy (54).png" id="3_3u6fe"]
 [ext_resource type="Resource" uid="uid://dpceslu0so260" path="res://Resources/Cards/Generic/dash.tres" id="3_dvfhm"]
-[ext_resource type="Texture2D" uid="uid://cn458ffp2kkwe" path="res://Assets/pixel_edges.png" id="4_8obpw"]
-[ext_resource type="Texture2D" uid="uid://cwkbg4gcpbibq" path="res://Assets/Icons/Sprites/Boardgames_Chip_Token_Circle_1_One.png" id="5_qla86"]
-[ext_resource type="Texture2D" uid="uid://cg4bd46fbxq5d" path="res://Assets/Icons/Sprites/Boardgames_Meeple_Big.png" id="6_8obpw"]
+[ext_resource type="Texture2D" uid="uid://cn458ffp2kkwe" path="res://Assets/UI/pixel_edges.png" id="4_8obpw"]
+[ext_resource type="Texture2D" uid="uid://cwkbg4gcpbibq" path="res://Assets/UI/Icons/Sprites/Boardgames_Chip_Token_Circle_1_One.png" id="5_qla86"]
+[ext_resource type="Texture2D" uid="uid://cg4bd46fbxq5d" path="res://Assets/UI/Icons/Sprites/Boardgames_Meeple_Big.png" id="6_8obpw"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8obpw"]
 texture = ExtResource("4_8obpw")
@@ -27,6 +27,7 @@ modulate_color = Color(0.1288298, 0.12882978, 0.12882978, 1)
 custom_minimum_size = Vector2(68, 112)
 custom_maximum_size = Vector2(68, 112)
 layout_mode = 3
+anchors_preset = 0
 offset_right = 68.0
 offset_bottom = 112.0
 theme = ExtResource("1_khuim")

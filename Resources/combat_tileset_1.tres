@@ -1,8 +1,8 @@
 [gd_resource type="TileSet" format=3 uid="uid://d23cjhbskfkhh"]
 
-[ext_resource type="Texture2D" uid="uid://xk5ihda0iv6" path="res://Assets/combat_tiles1.png" id="1_3u2pm"]
-[ext_resource type="Texture2D" uid="uid://cl7ogwn8ml56c" path="res://Assets/single_grid.png" id="2_6neli"]
-[ext_resource type="Texture2D" uid="uid://dpqinn1t8ut0g" path="res://Assets/Fantasy Battle Pack/Tiles/FullTileset.png" id="3_s86st"]
+[ext_resource type="Texture2D" uid="uid://xk5ihda0iv6" path="res://Assets/Combat/combat_tiles1.png" id="1_3u2pm"]
+[ext_resource type="Texture2D" uid="uid://cl7ogwn8ml56c" path="res://Assets/Combat/single_grid.png" id="2_6neli"]
+[ext_resource type="Texture2D" uid="uid://dpqinn1t8ut0g" path="res://Assets/Combat/Fantasy Battle Pack/Tiles/FullTileset.png" id="3_s86st"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6neli"]
 texture = ExtResource("1_3u2pm")
