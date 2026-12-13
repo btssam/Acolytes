@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://0xr3pdko0hm7"]
+
+[ext_resource type="Texture2D" uid="uid://oh2ng5bmyjvk" path="res://Assets/Portraits/Portrait Science Fantasy (96).png" id="1_1lgjm"]
+[ext_resource type="Script" uid="uid://csjercbka8hp" path="res://Resources/card_data_resource.gd" id="2_a4rrk"]
+
+[resource]
+script = ExtResource("2_a4rrk")
+title = "King of the Gods"
+desc = "Gain [color=red]+3 Power[/color]"
+card_art = ExtResource("1_1lgjm")
+mana_cost = 1
+type = 5
+targeting_type = 1
+metadata/_custom_type_script = "uid://csjercbka8hp"

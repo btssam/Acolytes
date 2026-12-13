@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dvcq6l0nhnrlw"]
+
+[ext_resource type="Texture2D" uid="uid://bmay0ebxvum5o" path="res://Assets/Portraits/Portrait Science Fantasy (34).png" id="1_2hx81"]
+[ext_resource type="Script" uid="uid://csjercbka8hp" path="res://Resources/card_data_resource.gd" id="2_s17qa"]
+
+[resource]
+script = ExtResource("2_s17qa")
+title = "Prep Time"
+desc = "Start next turn with 1 additional mana"
+card_art = ExtResource("1_2hx81")
+mana_cost = 1
+type = 3
+rarity = 2
+targeting_type = 0
+metadata/_custom_type_script = "uid://csjercbka8hp"

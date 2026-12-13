@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://cnq2radnrgyy1"]
+
+[ext_resource type="Texture2D" uid="uid://bniuqqgo6p81k" path="res://Assets/Portraits/Portrait Science Fantasy (16).png" id="1_ng7k6"]
+[ext_resource type="Script" uid="uid://csjercbka8hp" path="res://Resources/card_data_resource.gd" id="2_ltuwy"]
+
+[resource]
+script = ExtResource("2_ltuwy")
+title = "Strum"
+desc = "Grant [color=red]+2 Power[/color]"
+card_art = ExtResource("1_ng7k6")
+mana_cost = 1
+type = 2
+rarity = 1
+targeting_type = 3
+metadata/_custom_type_script = "uid://csjercbka8hp"

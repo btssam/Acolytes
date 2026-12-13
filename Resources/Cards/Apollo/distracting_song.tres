@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dbsnpwu7iqgo2"]
+
+[ext_resource type="Texture2D" uid="uid://bniuqqgo6p81k" path="res://Assets/Portraits/Portrait Science Fantasy (16).png" id="1_karuf"]
+[ext_resource type="Script" uid="uid://csjercbka8hp" path="res://Resources/card_data_resource.gd" id="2_m46lo"]
+
+[resource]
+script = ExtResource("2_m46lo")
+title = "Distracting Song"
+desc = "Inflict [color=blue]Stun[/color] within 5 tiles"
+card_art = ExtResource("1_karuf")
+mana_cost = 3
+type = 2
+rarity = 1
+targeting_type = 5
+metadata/_custom_type_script = "uid://csjercbka8hp"

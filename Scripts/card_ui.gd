@@ -38,7 +38,7 @@ func _ready() -> void:
 func apply_card_data() -> void:
 	if card_data == null:
 		return
-	%Title.text = card_data.title
+	%Title.text = card_data.title.to_upper()
 	%Desc.text = card_data.desc
 	%CardArt.texture = card_data.card_art
 	

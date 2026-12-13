@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://doy6whs6xc06"]
+
+[ext_resource type="Texture2D" uid="uid://cf5iwvlbcsdbp" path="res://Assets/Portraits/Portrait Science Fantasy (56).png" id="1_jlqg6"]
+[ext_resource type="Script" uid="uid://csjercbka8hp" path="res://Resources/card_data_resource.gd" id="2_xfnyc"]
+
+[resource]
+script = ExtResource("2_xfnyc")
+title = "DASH"
+desc = "Deal 5 damage in melee range"
+card_art = ExtResource("1_jlqg6")
+mana_cost = 1
+targeting_type = 5
+metadata/_custom_type_script = "uid://csjercbka8hp"
