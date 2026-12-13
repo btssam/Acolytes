@@ -11,11 +11,13 @@ enum TargetingType {NONE, SELF, ACOLYTE, ALLY, ALL_ALLIES, ENEMY, TILE, TARGET, 
 #can use bbcode for these strings
 @export var title: String = "CARD TITLE"
 @export_multiline var desc: String = ""
+
 @export var card_art: Texture2D
 @export var mana_cost: int
-
 @export var type: CardType = CardType.GENERIC
 @export var rarity: Rarity = Rarity.STARTER
 @export var targeting_type: TargetingType = TargetingType.TILE
+
+
 #some other variables related to actual deck stuff, maybe like isDiscarded or isExhausted?
 #maybe do some "upgraded desc" and "isUpgraded", but probably just make that another card resource
