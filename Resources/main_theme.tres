@@ -2,6 +2,19 @@
 
 [ext_resource type="FontFile" uid="uid://dnrsqgxwbvucc" path="res://Assets/monogram.ttf" id="1_rpoj5"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rpoj5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rpoj5"]
+bg_color = Color(0, 0, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_detail = 5
+
 [resource]
 default_font = ExtResource("1_rpoj5")
+FoldableContainer/styles/panel = SubResource("StyleBoxEmpty_rpoj5")
+FoldableContainer/styles/title_collapsed_hover_panel = SubResource("StyleBoxFlat_rpoj5")
+FoldableContainer/styles/title_collapsed_panel = SubResource("StyleBoxFlat_rpoj5")
+FoldableContainer/styles/title_hover_panel = SubResource("StyleBoxFlat_rpoj5")
+FoldableContainer/styles/title_panel = SubResource("StyleBoxFlat_rpoj5")
 Panel/styles/panel = null

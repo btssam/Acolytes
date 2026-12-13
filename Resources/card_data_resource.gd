@@ -3,11 +3,12 @@
 class_name CardData
 extends Resource
 
-#odd; if a god, will change background color. but generic and injury will not. Maybe need another one for "current Acolyte" or something
+#odd; if a god, will change background color. but generic and injury will not. Will likely need another one for "current Acolyte" or something
 enum CardType {GENERIC, INJURY, APOLLO, ATHENA, HERMES, ZEUS, ARES, DIONYSUS}
 enum Rarity {STARTER, COMMON, UNCOMMON, RARE}
 enum TargetingType {NONE, SELF, ACOLYTE, ALLY, ALL_ALLIES, ENEMY, TILE, TARGET, AOE}
 
+#can use bbcode for these strings
 @export var title: String = "CARD TITLE"
 @export_multiline var desc: String = ""
 @export var card_art: Texture2D
