@@ -9,7 +9,7 @@ extends Control
 
 
 var initial_position: Vector2
-var up_position: Vector2 = Vector2(0, -36)
+var up_position: Vector2 = Vector2(0, -38)
 
 #purely for intellisense; could just do get_parent() in-line
 @onready var slot: Control = get_parent() as Control
