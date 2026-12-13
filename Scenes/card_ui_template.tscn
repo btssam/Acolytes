@@ -5,6 +5,17 @@
 [ext_resource type="Texture2D" uid="uid://cr6y6cn5yo43m" path="res://Assets/Portraits/Portrait Science Fantasy (54).png" id="3_3u6fe"]
 [ext_resource type="Resource" uid="uid://dpceslu0so260" path="res://Resources/Cards/Generic/dash.tres" id="3_dvfhm"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dvfhm"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
 [node name="CardUI" type="Control" unique_id=1674763567]
 custom_minimum_size = Vector2(64, 100)
 custom_maximum_size = Vector2(64, 100)
@@ -17,6 +28,8 @@ script = ExtResource("2_am028")
 card_data = ExtResource("3_dvfhm")
 
 [node name="Panel" type="Panel" parent="." unique_id=2035242979]
+clip_children = 2
+clip_contents = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,8 +37,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dvfhm")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1858834226]
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1858834226]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -35,7 +49,7 @@ grow_vertical = 2
 mouse_filter = 2
 theme_override_constants/separation = 0
 
-[node name="CardArt" type="TextureRect" parent="VBoxContainer" unique_id=1001832358]
+[node name="CardArt" type="TextureRect" parent="Panel/VBoxContainer" unique_id=1001832358]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(64, 64)
 custom_maximum_size = Vector2(64, 64)
@@ -43,7 +57,7 @@ layout_mode = 2
 mouse_filter = 2
 texture = ExtResource("3_3u6fe")
 
-[node name="Title" type="RichTextLabel" parent="VBoxContainer" unique_id=1394181014]
+[node name="Title" type="RichTextLabel" parent="Panel/VBoxContainer" unique_id=1394181014]
 unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 2
@@ -52,7 +66,7 @@ text = "CARD TITLE"
 fit_content = true
 horizontal_alignment = 1
 
-[node name="Desc" type="RichTextLabel" parent="VBoxContainer" unique_id=1190141047]
+[node name="Desc" type="RichTextLabel" parent="Panel/VBoxContainer" unique_id=1190141047]
 unique_name_in_owner = true
 custom_maximum_size = Vector2(64, -1)
 layout_mode = 2
