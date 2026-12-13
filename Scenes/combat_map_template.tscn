@@ -67,11 +67,11 @@ title_position = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="UI/FullScreen/CardDock/FoldableContainer" unique_id=719933293]
 layout_mode = 2
-theme_override_constants/separation = 6
+theme_override_constants/separation = 2
 alignment = 1
 
 [node name="CardSlot" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=182772447]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -81,7 +81,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot2" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1522238781]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -91,7 +91,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot3" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=581437992]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -101,7 +101,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot4" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=754767908]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -111,7 +111,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot5" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1899940628]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -121,7 +121,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot6" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=490031330]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -131,7 +131,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot7" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=919984232]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -141,7 +141,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot8" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=921810115]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8
@@ -151,7 +151,7 @@ layout_mode = 0
 anchors_preset = 0
 
 [node name="CardSlot9" type="Control" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=20893601]
-custom_minimum_size = Vector2(64, 72)
+custom_minimum_size = Vector2(68, 76)
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 8

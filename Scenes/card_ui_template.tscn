@@ -4,34 +4,36 @@
 [ext_resource type="Script" uid="uid://jjhu32pniovc" path="res://Scripts/card_ui.gd" id="2_am028"]
 [ext_resource type="Texture2D" uid="uid://cr6y6cn5yo43m" path="res://Assets/Portraits/Portrait Science Fantasy (54).png" id="3_3u6fe"]
 [ext_resource type="Resource" uid="uid://dpceslu0so260" path="res://Resources/Cards/Generic/dash.tres" id="3_dvfhm"]
+[ext_resource type="Texture2D" uid="uid://cn458ffp2kkwe" path="res://Assets/pixel_edges.png" id="4_8obpw"]
 [ext_resource type="Texture2D" uid="uid://cwkbg4gcpbibq" path="res://Assets/Icons/Sprites/Boardgames_Chip_Token_Circle_1_One.png" id="5_qla86"]
 [ext_resource type="Texture2D" uid="uid://cg4bd46fbxq5d" path="res://Assets/Icons/Sprites/Boardgames_Meeple_Big.png" id="6_8obpw"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dvfhm"]
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
-corner_detail = 1
-anti_aliasing = false
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8obpw"]
+texture = ExtResource("4_8obpw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qla86"]
+texture = ExtResource("4_8obpw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.1288298, 0.12882978, 0.12882978, 1)
 
 [node name="CardUI" type="Control" unique_id=1674763567]
-custom_minimum_size = Vector2(64, 108)
-custom_maximum_size = Vector2(64, 108)
+custom_minimum_size = Vector2(68, 112)
+custom_maximum_size = Vector2(68, 112)
 layout_mode = 3
-offset_right = 64.0
-offset_bottom = 108.0
+offset_right = 68.0
+offset_bottom = 112.0
 theme = ExtResource("1_khuim")
 script = ExtResource("2_am028")
 card_data = ExtResource("3_dvfhm")
 
-[node name="Panel" type="Panel" parent="." unique_id=2035242979]
-clip_children = 2
-clip_contents = true
+[node name="Border" type="Panel" parent="." unique_id=461243164]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -40,7 +42,23 @@ offset_top = 8.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_dvfhm")
+theme_override_styles/panel = SubResource("StyleBoxTexture_8obpw")
+
+[node name="Panel" type="Panel" parent="." unique_id=2035242979]
+clip_children = 2
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 10.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_qla86")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1858834226]
 layout_mode = 1
@@ -94,6 +112,7 @@ offset_left = -7.0
 offset_right = 9.0
 offset_bottom = 16.0
 grow_horizontal = 2
+mouse_filter = 2
 texture = ExtResource("5_qla86")
 
 [node name="TargetIcon" type="TextureRect" parent="." unique_id=324184384]
@@ -109,4 +128,5 @@ offset_right = 8.0
 offset_bottom = 9.0
 grow_horizontal = 2
 grow_vertical = 0
+mouse_filter = 2
 texture = ExtResource("6_8obpw")
