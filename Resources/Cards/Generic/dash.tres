@@ -9,5 +9,4 @@ title = "DASH"
 desc = "Move up to 3 tiles"
 card_art = ExtResource("1_kchbv")
 mana_cost = 1
-targeting_type = 5
 metadata/_custom_type_script = "uid://csjercbka8hp"
