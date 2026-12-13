@@ -11,6 +11,7 @@ enum TargetingType {NONE, SELF, ACOLYTE, ALLY, ALL_ALLIES, ENEMY, TILE, TARGET, 
 @export var title: String = "CARD TITLE"
 @export_multiline var desc: String = ""
 @export var card_art: Texture2D
+@export var mana_cost: int
 
 @export var type: CardType = CardType.GENERIC
 @export var rarity: Rarity = Rarity.STARTER
