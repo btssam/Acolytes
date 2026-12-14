@@ -16,11 +16,20 @@ const MANA_ICONS: Dictionary[int, Texture2D] = {
 	5: preload("res://Assets/UI/Icons/Sprites/Boardgames_Chip_Token_Circle_5_Five.png"),
 	6: preload("res://Assets/UI/Icons/Sprites/Boardgames_Chip_Token_Circle_6_Six.png"),
 }
+
 const TARGETING_ICONS: Dictionary[CardData.TargetingType, Texture2D] = {
 	CardData.TargetingType.TILE: preload("res://Assets/UI/Icons/Sprites/Boardgames_Tetris_Piece_Block.png"),
-	CardData.TargetingType.ENEMY: preload("res://Assets/UI/Icons/Sprites/RPG_Stat_Accuracy_Ranged_Target.png"),
-	CardData.TargetingType.ALLY: preload("res://Assets/UI/Icons/Sprites/Boardgames_Meeple_Big.png"),
+	CardData.TargetingType.ENEMY: preload("res://Assets/UI/Icons/Sprites/Boardgames_Meeple_Big_Red.png"),
+	CardData.TargetingType.ALLY: preload("res://Assets/UI/Icons/Sprites/Boardgames_Meeple_Big_Green.png"),
+	CardData.TargetingType.ALL_ALLIES: preload("res://Assets/UI/Icons/Sprites/Boardgames_Meeple_Big_3D_Green.png"),
+	CardData.TargetingType.NONE: null,
 	# add the rest of CardData.TargetingType here
+}
+
+const BACKGROUND_COLORS: Dictionary[CardData.CardType, Color] = {
+	CardData.CardType.APOLLO: Color(0.676, 0.269, 0.186, 1.0),
+	CardData.CardType.ZEUS: Color(0.65, 0.532, 0.208, 1.0),
+	CardData.CardType.ATHENA: Color(0.302, 0.433, 0.63, 1.0),
 }
 
 var initial_position: Vector2
@@ -50,15 +59,22 @@ func apply_card_data() -> void:
 		%ManaIcon.visible =  false
 		print('warning: no mana icon found')
 	
-	var target_icon: Texture2D = TARGETING_ICONS.get(card_data.targeting_type, null)
-	%TargetIcon.texture = target_icon
-	if target_icon:
-		%TargetIcon.visible =  true
+	if card_data.targeting_type == CardData.TargetingType.NONE:
+		%TargetIcon.texture = null
+		%TargetIcon.visible = false
 	else:
-		%TargetIcon.visible =  false
-		print('warning: no target icon found')
+		var target_icon: Texture2D = TARGETING_ICONS.get(card_data.targeting_type, null)
+		%TargetIcon.texture = target_icon
+		if target_icon:
+			%TargetIcon.visible =  true
+		else:
+			%TargetIcon.visible =  false
+			print('warning: no target icon found')
 	
-	
+	var card_color: Color = BACKGROUND_COLORS.get(card_data.type, Color.WHITE)
+	if card_color:
+		%Border.modulate = card_color
+
 func _on_mouse_entered():
 	#this can be tweened to be smoother
 	if slot:

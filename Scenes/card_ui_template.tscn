@@ -37,6 +37,7 @@ script = ExtResource("2_am028")
 card_data = ExtResource("3_dvfhm")
 
 [node name="Border" type="Panel" parent="." unique_id=461243164]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -85,6 +86,7 @@ texture = ExtResource("3_3u6fe")
 custom_minimum_size = Vector2(64, 6)
 clip_contents = true
 layout_mode = 2
+mouse_filter = 2
 
 [node name="Title" type="RichTextLabel" parent="Panel/VBoxContainer/Title_Padding" unique_id=1394181014]
 unique_name_in_owner = true

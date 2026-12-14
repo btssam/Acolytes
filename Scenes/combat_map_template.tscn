@@ -5,6 +5,12 @@
 [ext_resource type="PackedScene" uid="uid://bb7sr7e56dvks" path="res://Scenes/combat_acolyte_template.tscn" id="3_pxsdb"]
 [ext_resource type="Theme" uid="uid://ud41cc4bp13" path="res://Resources/main_theme.tres" id="4_iqyeo"]
 [ext_resource type="PackedScene" uid="uid://blq7a35jtcqug" path="res://Scenes/card_slot.tscn" id="5_wfr4m"]
+[ext_resource type="Resource" uid="uid://dbsnpwu7iqgo2" path="res://Resources/Cards/Apollo/distracting_song.tres" id="6_2ktxp"]
+[ext_resource type="Resource" uid="uid://cnq2radnrgyy1" path="res://Resources/Cards/Apollo/strum.tres" id="7_kw67k"]
+[ext_resource type="Resource" uid="uid://dvcq6l0nhnrlw" path="res://Resources/Cards/Athena/prep_time.tres" id="8_cxsyp"]
+[ext_resource type="Resource" uid="uid://3dugkxif7ytj" path="res://Resources/Cards/Athena/strategic_gambit.tres" id="9_u100i"]
+[ext_resource type="Resource" uid="uid://0xr3pdko0hm7" path="res://Resources/Cards/Zeus/king_of_the_gods.tres" id="10_ro0to"]
+[ext_resource type="Resource" uid="uid://dllcx4uktx5il" path="res://Resources/Cards/Zeus/lightning_zap.tres" id="11_hi3yh"]
 
 [node name="Combat_Map_Template" type="Node2D" unique_id=1775972133]
 
@@ -74,26 +80,63 @@ alignment = 1
 [node name="CardSlot" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1979852657 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
 
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot" index="0" unique_id=1674763567]
+card_data = ExtResource("6_2ktxp")
+
 [node name="CardSlot2" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1328337806 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot2" index="0" unique_id=1674763567]
+card_data = ExtResource("7_kw67k")
 
 [node name="CardSlot3" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1864562225 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
 
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot3" index="0" unique_id=1674763567]
+card_data = ExtResource("7_kw67k")
+
 [node name="CardSlot4" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1041818682 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot4" index="0" unique_id=1674763567]
+card_data = ExtResource("8_cxsyp")
 
 [node name="CardSlot5" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=935186368 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
 
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot5" index="0" unique_id=1674763567]
+card_data = ExtResource("9_u100i")
+
 [node name="CardSlot6" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1799666613 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot6" index="0" unique_id=1674763567]
+card_data = ExtResource("8_cxsyp")
 
 [node name="CardSlot7" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=758813959 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
 
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot7" index="0" unique_id=1674763567]
+card_data = ExtResource("10_ro0to")
+
 [node name="CardSlot8" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1827995593 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
 
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot8" index="0" unique_id=1674763567]
+card_data = ExtResource("11_hi3yh")
+
 [node name="CardSlot9" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=1707880322 instance=ExtResource("5_wfr4m")]
 layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot9" index="0" unique_id=1674763567]
+card_data = ExtResource("11_hi3yh")
+
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot2"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot3"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot4"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot5"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot6"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot7"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot8"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot9"]
