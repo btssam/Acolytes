@@ -1,12 +1,12 @@
+#handles the lower card and dock and some card UI. adjusts overlap based on number of cards
+
+class_name CardDock
 extends Control
 
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	adjust_card_overlap()
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	#technically should be done when card is drawn/discarded, but it is so simple, efficiency DOES NOT matter here. can easily move it once draw/discard functions are made
 	adjust_card_overlap()

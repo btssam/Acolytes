@@ -11,4 +11,5 @@ card_art = ExtResource("1_1lgjm")
 mana_cost = 1
 type = 5
 targeting_type = 1
+status_effects = Array[int]([1])
 metadata/_custom_type_script = "uid://csjercbka8hp"

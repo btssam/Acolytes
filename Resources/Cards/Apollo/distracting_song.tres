@@ -12,4 +12,5 @@ mana_cost = 3
 type = 2
 rarity = 1
 targeting_type = 5
+status_effects = Array[int]([0])
 metadata/_custom_type_script = "uid://csjercbka8hp"

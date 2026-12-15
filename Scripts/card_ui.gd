@@ -1,3 +1,4 @@
+class_name CardUI
 extends Control
 
 @export var card_data: CardData:
@@ -75,6 +76,8 @@ func apply_card_data() -> void:
 	if card_color:
 		%Border.modulate = card_color
 
+
+
 func _on_mouse_entered():
 	#this can be tweened to be smoother
 	if slot:
@@ -83,6 +86,8 @@ func _on_mouse_entered():
 		print('warning: parent slot missing')
 	z_index = 1
 	position = initial_position + up_position
+	
+	Events.card_hovered.emit(self, card_data)
 
 func _on_mouse_exited():
 	#this can be tweened to be smoother
@@ -92,4 +97,6 @@ func _on_mouse_exited():
 		print('warning: parent slot missing')
 	z_index = 0
 	position = initial_position
+	
+	Events.card_unhovered.emit(self)
 	

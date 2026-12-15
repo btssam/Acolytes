@@ -12,6 +12,7 @@
 [ext_resource type="Resource" uid="uid://3dugkxif7ytj" path="res://Resources/Cards/Athena/strategic_gambit.tres" id="9_u100i"]
 [ext_resource type="Resource" uid="uid://0xr3pdko0hm7" path="res://Resources/Cards/Zeus/king_of_the_gods.tres" id="10_ro0to"]
 [ext_resource type="Resource" uid="uid://dllcx4uktx5il" path="res://Resources/Cards/Zeus/lightning_zap.tres" id="11_hi3yh"]
+[ext_resource type="Script" uid="uid://c8yfs5tbpb0xm" path="res://Scripts/tooltip.gd" id="13_u100i"]
 
 [node name="Combat_Map_Template" type="Node2D" unique_id=1775972133]
 
@@ -151,6 +152,26 @@ layout_mode = 2
 
 [node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot12" index="0" unique_id=1674763567]
 card_data = ExtResource("11_hi3yh")
+
+[node name="Tooltip" type="Control" parent="UI/FullScreen" unique_id=130039511]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("13_u100i")
+
+[node name="Panel" type="Panel" parent="UI/FullScreen/Tooltip" unique_id=1962459893]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot"]
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot2"]

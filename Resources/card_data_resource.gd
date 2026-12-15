@@ -8,6 +8,9 @@ enum CardType {GENERIC, INJURY, APOLLO, ATHENA, HERMES, ZEUS, ARES, DIONYSUS}
 enum Rarity {STARTER, COMMON, UNCOMMON, RARE}
 enum TargetingType {NONE, SELF, ACOLYTE, ALLY, ALL_ALLIES, ENEMY, TILE, TARGET, AOE}
 
+enum Keywords {}
+enum StatusEffects{STUN, POWER}
+
 #can use bbcode for these strings
 @export var title: String = "CARD TITLE"
 @export_multiline var desc: String = ""
@@ -17,6 +20,10 @@ enum TargetingType {NONE, SELF, ACOLYTE, ALLY, ALL_ALLIES, ENEMY, TILE, TARGET, 
 @export var type: CardType = CardType.GENERIC
 @export var rarity: Rarity = Rarity.STARTER
 @export var targeting_type: TargetingType = TargetingType.TILE
+
+#for tooltips
+@export var keywords: Array[Keywords] = []
+@export var status_effects: Array[StatusEffects] = []
 
 
 #some other variables related to actual deck stuff, maybe like isDiscarded or isExhausted?
