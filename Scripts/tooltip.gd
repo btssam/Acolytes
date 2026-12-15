@@ -2,7 +2,7 @@ extends PanelContainer
 
 
 #we truly wont have more than a dozen, so this is a sufficient and effective data stucture
-#just might want to store it somewhere else, so It can be seen during caard selection screens
+#just might want to store it somewhere else, so It can be seen during caard selection screens and during gameplay (highlighting an existing units
 const STATUS_TOOLTIPS: Dictionary[CardData.StatusEffects, Dictionary] = {
 	CardData.StatusEffects.STUN: {
 		"title": "Stun",
@@ -50,12 +50,27 @@ func _on_card_hovered(card_ui: CardUI, card_data: CardData):
 		global_position = pos
 		active_card = card_ui
 
-func update_tooltip_text(card_data):
-	if card_data.status_effects:
-		for status in card_data.status_effects:
-			print(status)
+func update_tooltip_text(card_data: CardData):
+	var entries = []
+
+	for status in card_data.status_effects:
+		var info: Dictionary = STATUS_TOOLTIPS.get(status, {})
+		if not info.is_empty():
+			entries.append(format_entry(info))
+	
+	for keyword in card_data.keywords:
+		var info: Dictionary = KEYWORD_TOOLTIPS.get(keyword, {})
+		if not info.is_empty():
+			entries.append(format_entry(info))
+		
+	%RichTextLabel.text = "\n\n".join(entries)
+
+func format_entry(info: Dictionary):
+	var hex: String = info["color"].to_html(false)
+	return "[color=#%s]%s[/color]\n%s" % [hex, info["title"], info["desc"]]
 
 func _on_card_unhovered(card_ui: CardUI):
+	%RichTextLabel.text = ""
 	if card_ui == active_card:
 		active_card = null
 		hide()
