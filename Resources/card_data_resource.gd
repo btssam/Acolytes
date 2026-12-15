@@ -8,7 +8,7 @@ enum CardType {GENERIC, INJURY, APOLLO, ATHENA, HERMES, ZEUS, ARES, DIONYSUS}
 enum Rarity {STARTER, COMMON, UNCOMMON, RARE}
 enum TargetingType {NONE, SELF, ACOLYTE, ALLY, ALL_ALLIES, ENEMY, TILE, TARGET, AOE}
 
-enum Keywords {}
+enum Keywords {TURN}
 enum StatusEffects{STUN, POWER}
 
 #can use bbcode for these strings

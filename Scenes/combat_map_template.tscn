@@ -154,36 +154,20 @@ layout_mode = 2
 [node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot12" index="0" unique_id=1674763567]
 card_data = ExtResource("11_hi3yh")
 
-[node name="Tooltip" type="Control" parent="UI/FullScreen" unique_id=130039511]
+[node name="Tooltip" type="PanelContainer" parent="UI/FullScreen" unique_id=1186903412]
 custom_minimum_size = Vector2(136, 0)
 custom_maximum_size = Vector2(136, 112)
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_right = 136.0
+offset_bottom = 40.0
+mouse_filter = 2
 script = ExtResource("13_u100i")
 
-[node name="Panel" type="Panel" parent="UI/FullScreen/Tooltip" unique_id=1962459893]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="RichTextLabel" type="RichTextLabel" parent="UI/FullScreen/Tooltip/Panel" unique_id=1694334435]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="RichTextLabel" type="RichTextLabel" parent="UI/FullScreen/Tooltip" unique_id=1694334435]
+layout_mode = 2
+mouse_filter = 2
 text = "TEST"
+fit_content = true
 
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot"]
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot2"]
