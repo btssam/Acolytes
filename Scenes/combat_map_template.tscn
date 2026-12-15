@@ -3,6 +3,7 @@
 [ext_resource type="TileSet" uid="uid://d23cjhbskfkhh" path="res://Resources/combat_tileset_1.tres" id="1_eu6co"]
 [ext_resource type="Script" uid="uid://dnxbvjsd7exoc" path="res://Scripts/grid_tile_map.gd" id="2_4gj5m"]
 [ext_resource type="PackedScene" uid="uid://bb7sr7e56dvks" path="res://Scenes/combat_acolyte_template.tscn" id="3_pxsdb"]
+[ext_resource type="Script" uid="uid://cxs8ognqrs2k3" path="res://Scripts/card_dock.gd" id="4_cxsyp"]
 [ext_resource type="Theme" uid="uid://ud41cc4bp13" path="res://Resources/main_theme.tres" id="4_iqyeo"]
 [ext_resource type="PackedScene" uid="uid://blq7a35jtcqug" path="res://Scenes/card_slot.tscn" id="5_wfr4m"]
 [ext_resource type="Resource" uid="uid://dbsnpwu7iqgo2" path="res://Resources/Cards/Apollo/distracting_song.tres" id="6_2ktxp"]
@@ -59,6 +60,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 0
+script = ExtResource("4_cxsyp")
 
 [node name="FoldableContainer" type="FoldableContainer" parent="UI/FullScreen/CardDock" unique_id=243304]
 layout_mode = 1
@@ -73,6 +75,7 @@ title = "Card Dock"
 title_position = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="UI/FullScreen/CardDock/FoldableContainer" unique_id=719933293]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 2
 alignment = 1
@@ -131,6 +134,24 @@ layout_mode = 2
 [node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot9" index="0" unique_id=1674763567]
 card_data = ExtResource("11_hi3yh")
 
+[node name="CardSlot10" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=970774676 instance=ExtResource("5_wfr4m")]
+layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot10" index="0" unique_id=1674763567]
+card_data = ExtResource("11_hi3yh")
+
+[node name="CardSlot11" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=227178748 instance=ExtResource("5_wfr4m")]
+layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot11" index="0" unique_id=1674763567]
+card_data = ExtResource("11_hi3yh")
+
+[node name="CardSlot12" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer" unique_id=849208566 instance=ExtResource("5_wfr4m")]
+layout_mode = 2
+
+[node name="CardUI" parent="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot12" index="0" unique_id=1674763567]
+card_data = ExtResource("11_hi3yh")
+
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot"]
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot2"]
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot3"]
@@ -140,3 +161,6 @@ card_data = ExtResource("11_hi3yh")
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot7"]
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot8"]
 [editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot9"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot10"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot11"]
+[editable path="UI/FullScreen/CardDock/FoldableContainer/HBoxContainer/CardSlot12"]
